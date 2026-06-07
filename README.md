@@ -215,7 +215,7 @@ The in-sample vs out-of-sample divergence provides empirical evidence for Semi-S
 **Anushka Trivedi** — B.Tech CSE (Data Science), NIET Greater Noida  
 **Tanuj Upadhyay** — B.Tech CSE (Data Science), NIET Greater Noida  
 
-*Capstone Project | Department of Computer Science and Engineering | Session 2025-26*  
+*Capstone Project | Department of Computer Science and Engineering - Data Science | Session 2025-26*  
 *Supervised by Dr. Ashish Chakraverti & Dr. Nidhi Sharma, NIET Greater Noida*
 
 ---
