@@ -1,4 +1,3 @@
-# Macroeconomic-Determinants-and-Forecastability-of-NIFTY-50
 # 📈 Macroeconomic Determinants and Forecastability of NIFTY 50 Returns
 ### A Longitudinal Time-Series Econometric Study (2008–2025)
 
